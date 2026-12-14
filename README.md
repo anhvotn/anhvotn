@@ -1,6 +1,6 @@
 # Hi, I'm Anh
 
-I worked as a Data Analyst in Swiss banks. In my own time, I test whether reinforcement learning methods from courses and papers hold up on real market data.
+I worked as a Data Analyst in Swiss banks. In my own time, I test volatility paper trading and whether reinforcement learning methods from courses and papers hold up on real market data.
 
 ## What I found
 
