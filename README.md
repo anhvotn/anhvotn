@@ -4,7 +4,7 @@ I worked as a Data Analyst in Swiss banks. In my own time, I test volatility pap
 
 ## What I found
 
-I tested reinforcement learning agents for FX trading, futures, multi-asset portfolios and goal-based wealth management. I also tried to replicate Zhang, Zohren and Roberts (2020). Each agent had to beat a simple rule over walk-forward periods it hadn't seen, after trading costs, and do better than 95% of random strategies. None of them passed. The same reasons came up in every project.
+I tested reinforcement learning agents for FX trading, futures, multi-asset portfolios and goal-based wealth management. I also tried to replicate Zhang, Zohren and Roberts (2020) - Deep Reinforcement Learning for Trading. *The Journal of Financial Data Science*, 2(2), 25–40. https://arxiv.org/abs/1911.10107. Each agent had to beat a simple rule over walk-forward periods it hadn't seen, after trading costs, and do better than 95% of random strategies. None of them passed. The same reasons came up in every project.
 
 **The signal is weak.** RL solves a control problem, but trading on daily data is mostly a prediction problem. An agent can only learn when to buy or sell if past prices say something about future returns. In daily FX, ETF and futures data that information is tiny compared with the noise. With nothing real to predict, a good optimiser ends up fitting noise.
 
