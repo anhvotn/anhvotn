@@ -16,6 +16,8 @@ I tested reinforcement learning agents for FX trading, futures, multi-asset port
 
 **Exact models need inputs nobody knows.** G-Learner solves the allocation problem exactly, but only if you give it expected returns. Estimated from history, these carry large errors, and the optimiser leans on them. A fixed 60/40 mix makes no forecast, so it has nothing to get wrong, and it did as well or better.
 
+The negative results don't come from the code. The environments, agents and evaluation tools are tested (the FX project alone has 36 unit tests) and can be reused for other markets and strategies. Walk-forward splits, random-strategy benchmarks, realistic costs and financing are all built in, so a new idea can be checked properly in a few steps. The limit is the data. Free sources give daily prices for a few decades, which is too little and too coarse for an agent to find a real edge. With richer data, such as intraday prices, order books or longer histories across many more markets, the same code could be run again without changes.
+
 One practical result came out of the work. When rebalancing a portfolio with a tolerance band, trading each holding back to the edge of the band instead of to its target cut costs by about a third in my tests. That rule is now the [band rebalancer](https://github.com/anhvotn/band-rebalancer).
 
 RL is better suited to settings with plenty of data and stable conditions, such as order execution and market making on order-book data, where an agent sees millions of events and the costs are known in advance.
